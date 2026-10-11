@@ -1,0 +1,98 @@
+{
+  "thme": {
+    "error_type": "thme",
+    "n_records": 6508,
+    "n_with_line": 5618,
+    "n_line_null": 890,
+    "n_mutation_locatable": 5618,
+    "err_on_mutated_line_rate": 0.0088999644001424,
+    "err_inside_theorem_body_rate": 0.8775364898540405,
+    "n_src_hash_groups": 584,
+    "n_groups_with_inconsistent_offset": 269,
+    "inconsistent_offset_rate": 0.4606164383561644,
+    "dominant_offset": -2,
+    "dominant_offset_share": 0.4280821917808219,
+    "gap_histogram_top": {
+      "-2": 4187,
+      "-3": 362,
+      "-1": 203,
+      "-4": 138,
+      "-5": 93,
+      "-6": 64,
+      "0": 48,
+      "-8": 41
+    }
+  },
+  "tme": {
+    "error_type": "tme",
+    "n_records": 2462,
+    "n_with_line": 2462,
+    "n_line_null": 0,
+    "n_mutation_locatable": 2462,
+    "err_on_mutated_line_rate": 0.17018683996750608,
+    "err_inside_theorem_body_rate": 0.7843216896831844,
+    "n_src_hash_groups": 1200,
+    "n_groups_with_inconsistent_offset": 488,
+    "inconsistent_offset_rate": 0.4066666666666667,
+    "dominant_offset": -2,
+    "dominant_offset_share": 0.30416666666666664,
+    "gap_histogram_top": {
+      "-2": 950,
+      "-1": 365,
+      "0": 357,
+      "-3": 221,
+      "1": 90,
+      "-4": 72,
+      "-5": 57,
+      "2": 30
+    }
+  },
+  "lme": {
+    "error_type": "lme",
+    "n_records": 1221,
+    "n_with_line": 1221,
+    "n_line_null": 0,
+    "n_mutation_locatable": 1210,
+    "err_on_mutated_line_rate": 0.24380165289256198,
+    "err_inside_theorem_body_rate": 0.7084357084357085,
+    "n_src_hash_groups": 1189,
+    "n_groups_with_inconsistent_offset": 4,
+    "inconsistent_offset_rate": 0.00336417157275021,
+    "dominant_offset": 0,
+    "dominant_offset_share": 0.17157275021026072,
+    "gap_histogram_top": {
+      "0": 206,
+      "-3": 149,
+      "-2": 109,
+      "-4": 108,
+      "-1": 84,
+      "-5": 67,
+      "1": 50,
+      "-6": 43
+    }
+  },
+  "mlme": {
+    "error_type": "mlme",
+    "n_records": 907,
+    "n_with_line": 907,
+    "n_line_null": 0,
+    "n_mutation_locatable": 906,
+    "err_on_mutated_line_rate": 0.6633554083885209,
+    "err_inside_theorem_body_rate": 0.9889746416758545,
+    "n_src_hash_groups": 882,
+    "n_groups_with_inconsistent_offset": 3,
+    "inconsistent_offset_rate": 0.003401360544217687,
+    "dominant_offset": 0,
+    "dominant_offset_share": 0.07256235827664399,
+    "gap_histogram_top": {
+      "0": 64,
+      "-1": 54,
+      "1": 52,
+      "8": 47,
+      "13": 45,
+      "12": 44,
+      "10": 44,
+      "7": 41
+    }
+  }
+}

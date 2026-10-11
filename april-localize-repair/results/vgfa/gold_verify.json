@@ -1,0 +1,34 @@
+{
+  "n": 200,
+  "gold_ok": 156,
+  "gold_ok_rate": 0.78,
+  "self_contained": {
+    "n": 156,
+    "ok": 156,
+    "rate": 1.0
+  },
+  "not_self_contained": {
+    "n": 44,
+    "ok": 0,
+    "rate": 0.0
+  },
+  "by_type": {
+    "thme": {
+      "n": 50,
+      "ok": 41
+    },
+    "tme": {
+      "n": 50,
+      "ok": 42
+    },
+    "lme": {
+      "n": 50,
+      "ok": 33
+    },
+    "mlme": {
+      "n": 50,
+      "ok": 40
+    }
+  },
+  "bypass_in_gold": 0
+}

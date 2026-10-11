@@ -1,0 +1,29 @@
+{
+  "split": "val",
+  "n": 40,
+  "baseline_incorrect_ok": 0,
+  "gold_ok": 0,
+  "recovered": 0,
+  "by_type": {
+    "thme": {
+      "n": 10,
+      "baseline_incorrect_ok": 0,
+      "gold_ok": 0
+    },
+    "tme": {
+      "n": 10,
+      "baseline_incorrect_ok": 0,
+      "gold_ok": 0
+    },
+    "lme": {
+      "n": 10,
+      "baseline_incorrect_ok": 0,
+      "gold_ok": 0
+    },
+    "mlme": {
+      "n": 10,
+      "baseline_incorrect_ok": 0,
+      "gold_ok": 0
+    }
+  }
+}

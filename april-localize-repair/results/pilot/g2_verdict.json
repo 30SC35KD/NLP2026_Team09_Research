@@ -1,0 +1,47 @@
+{
+  "split_rates": {
+    "val": {
+      "n": 9263,
+      "n_usable_label": 8513,
+      "n_misaligned": 7389,
+      "n_misaligned_groups": 959,
+      "p_misaligned": 0.867966639257606
+    },
+    "test": {
+      "n": 1835,
+      "n_usable_label": 1684,
+      "n_misaligned": 1447,
+      "n_misaligned_groups": 183,
+      "p_misaligned": 0.8592636579572447
+    }
+  },
+  "pooled": {
+    "n": 10197,
+    "p_misaligned": 0.8665293713837403,
+    "p_misaligned_lo": 0.8539973248276571,
+    "p_misaligned_hi": 0.8781602761451628,
+    "n_misaligned": 8836,
+    "n_clusters": 1236
+  },
+  "caveats": [
+    "Diff-derived spans are reference-edit localizations, not unique semantic root causes.",
+    "G3 (oracle-span pilot) and P0-E (Lean smoke test) are separate deliverables."
+  ],
+  "sanity": {
+    "n_missing_line": 890,
+    "n_zero_hunk": 11,
+    "line_at_error_match_rate": 0.9415399705738107,
+    "n_insert_samples": 941,
+    "n_insert_distance_changed": 6
+  },
+  "gate_G2": {
+    "rule": "pooled P(d>0) >= 0.15 AND >= 100 misaligned val/test samples",
+    "pooled_p_misaligned": 0.8665293713837403,
+    "pooled_ci": [
+      0.8539973248276571,
+      0.8781602761451628
+    ],
+    "misaligned_eval_capacity": 8836,
+    "pass": true
+  }
+}

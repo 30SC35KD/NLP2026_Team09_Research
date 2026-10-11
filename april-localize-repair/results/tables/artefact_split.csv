@@ -1,0 +1,5 @@
+error_type,n,offset_exactly_zero,offset_is_group_dominant,offset_deviates_within_source,single_mutation_source,offset_positive_downstream,error_text_names_mutated_ident
+thme,5618,48,4398,1185,35,152,1866
+tme,2462,357,1463,614,385,224,0
+lme,1210,206,19,10,1181,366,0
+mlme,906,64,8,19,879,730,0

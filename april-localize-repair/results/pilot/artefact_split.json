@@ -1,0 +1,47 @@
+{
+  "table": [
+    {
+      "error_type": "thme",
+      "n": 5618,
+      "offset_exactly_zero": 48,
+      "offset_is_group_dominant": 4398,
+      "offset_deviates_within_source": 1185,
+      "single_mutation_source": 35,
+      "offset_positive_downstream": 152,
+      "error_text_names_mutated_ident": 1866
+    },
+    {
+      "error_type": "tme",
+      "n": 2462,
+      "offset_exactly_zero": 357,
+      "offset_is_group_dominant": 1463,
+      "offset_deviates_within_source": 614,
+      "single_mutation_source": 385,
+      "offset_positive_downstream": 224,
+      "error_text_names_mutated_ident": 0
+    },
+    {
+      "error_type": "lme",
+      "n": 1210,
+      "offset_exactly_zero": 206,
+      "offset_is_group_dominant": 19,
+      "offset_deviates_within_source": 10,
+      "single_mutation_source": 1181,
+      "offset_positive_downstream": 366,
+      "error_text_names_mutated_ident": 0
+    },
+    {
+      "error_type": "mlme",
+      "n": 906,
+      "offset_exactly_zero": 64,
+      "offset_is_group_dominant": 8,
+      "offset_deviates_within_source": 19,
+      "single_mutation_source": 879,
+      "offset_positive_downstream": 730,
+      "error_text_names_mutated_ident": 0
+    }
+  ],
+  "n": 10196,
+  "offset_nonzero": 9521,
+  "offset_deviates_within_source": 3835
+}

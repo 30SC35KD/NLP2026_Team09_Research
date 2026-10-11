@@ -1,0 +1,142 @@
+[
+  {
+    "seq_len": 512,
+    "batch": 1,
+    "grad_checkpointing": true,
+    "vram_total_gb": 8.59,
+    "load_seconds": 26.6,
+    "after_load": {
+      "alloc_gb": 1.15,
+      "reserved_gb": 1.2,
+      "free_gb": 6.23,
+      "total_gb": 8.59
+    },
+    "actual_tokens": 512,
+    "ok": true,
+    "loss": 0.0793,
+    "step_seconds_median": 4.47,
+    "peak_alloc_gb": 3.2,
+    "peak_reserved_gb": 3.45,
+    "headroom_gb": 5.14
+  },
+  {
+    "seq_len": 768,
+    "batch": 1,
+    "grad_checkpointing": true,
+    "vram_total_gb": 8.59,
+    "load_seconds": 3.9,
+    "after_load": {
+      "alloc_gb": 1.15,
+      "reserved_gb": 1.2,
+      "free_gb": 6.23,
+      "total_gb": 8.59
+    },
+    "actual_tokens": 768,
+    "ok": true,
+    "loss": 0.0524,
+    "step_seconds_median": 3.31,
+    "peak_alloc_gb": 3.87,
+    "peak_reserved_gb": 4.39,
+    "headroom_gb": 4.2
+  },
+  {
+    "seq_len": 1024,
+    "batch": 1,
+    "grad_checkpointing": true,
+    "vram_total_gb": 8.59,
+    "load_seconds": 3.4,
+    "after_load": {
+      "alloc_gb": 1.15,
+      "reserved_gb": 1.2,
+      "free_gb": 6.23,
+      "total_gb": 8.59
+    },
+    "actual_tokens": 1024,
+    "ok": true,
+    "loss": 0.0398,
+    "step_seconds_median": 3.23,
+    "peak_alloc_gb": 4.53,
+    "peak_reserved_gb": 5.01,
+    "headroom_gb": 3.58
+  },
+  {
+    "seq_len": 1280,
+    "batch": 1,
+    "grad_checkpointing": true,
+    "vram_total_gb": 8.59,
+    "load_seconds": 2.3,
+    "after_load": {
+      "alloc_gb": 1.15,
+      "reserved_gb": 1.2,
+      "free_gb": 6.23,
+      "total_gb": 8.59
+    },
+    "actual_tokens": 1280,
+    "ok": true,
+    "loss": 0.0318,
+    "step_seconds_median": 3.88,
+    "peak_alloc_gb": 5.2,
+    "peak_reserved_gb": 5.63,
+    "headroom_gb": 2.96
+  },
+  {
+    "seq_len": 1536,
+    "batch": 1,
+    "grad_checkpointing": true,
+    "vram_total_gb": 8.59,
+    "load_seconds": 5.4,
+    "after_load": {
+      "alloc_gb": 1.15,
+      "reserved_gb": 1.2,
+      "free_gb": 6.23,
+      "total_gb": 8.59
+    },
+    "actual_tokens": 1536,
+    "ok": true,
+    "loss": 0.026,
+    "step_seconds_median": 3.85,
+    "peak_alloc_gb": 5.87,
+    "peak_reserved_gb": 6.31,
+    "headroom_gb": 2.28
+  },
+  {
+    "seq_len": 2048,
+    "batch": 1,
+    "grad_checkpointing": true,
+    "vram_total_gb": 8.59,
+    "load_seconds": 3.1,
+    "after_load": {
+      "alloc_gb": 1.15,
+      "reserved_gb": 1.2,
+      "free_gb": 6.23,
+      "total_gb": 8.59
+    },
+    "actual_tokens": 2048,
+    "ok": true,
+    "loss": 0.0198,
+    "step_seconds_median": 4.55,
+    "peak_alloc_gb": 7.21,
+    "peak_reserved_gb": 7.79,
+    "headroom_gb": 0.8
+  },
+  {
+    "seq_len": 2560,
+    "batch": 1,
+    "grad_checkpointing": true,
+    "vram_total_gb": 8.59,
+    "load_seconds": 2.3,
+    "after_load": {
+      "alloc_gb": 1.15,
+      "reserved_gb": 1.2,
+      "free_gb": 6.23,
+      "total_gb": 8.59
+    },
+    "actual_tokens": 2560,
+    "ok": true,
+    "loss": 0.0161,
+    "step_seconds_median": 10.04,
+    "peak_alloc_gb": 8.54,
+    "peak_reserved_gb": 9.3,
+    "headroom_gb": -0.71
+  }
+]

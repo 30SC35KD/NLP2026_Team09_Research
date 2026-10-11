@@ -1,0 +1,139 @@
+{
+  "splits": {
+    "val": {
+      "n": 9263,
+      "replay_exact_rate": 1.0,
+      "single_hunk_rate": 0.8435711972363166,
+      "single_span_coverable_rate": 0.8445428047068985,
+      "enclosing_span_replays_rate": 1.0,
+      "n_hunks_histogram": {
+        "0": 9,
+        "1": 7814,
+        "2": 1224,
+        "3": 212,
+        "4": 2,
+        "5": 1,
+        "9": 1
+      },
+      "edit_line_count_histogram": {
+        "0": 9,
+        "1": 7250,
+        "2": 1045,
+        "3": 515,
+        "4": 95,
+        "5": 56,
+        "6": 45,
+        "7": 51,
+        ">=8": 197
+      },
+      "replacement_line_count_histogram": {
+        "0": 9,
+        "1": 7426,
+        "2": 966,
+        "3": 456,
+        "4": 130,
+        "5": 82,
+        "6": 66,
+        "7": 46,
+        ">=8": 82
+      },
+      "distance_histogram": {
+        "0": 1124,
+        "1": 853,
+        "2": 4558,
+        "3": 691,
+        "4": 311,
+        "5": 208,
+        "6": 126,
+        "7": 88,
+        "8": 61,
+        "9": 56,
+        "10": 37,
+        ">=11": 400
+      },
+      "counters": {
+        "total": 9263,
+        "replay_exact": 9263,
+        "single_hunk": 7814,
+        "single_span_coverable": 7823,
+        "enclosing_span_replays": 9263,
+        "diagnostic_outside_edit": 7389,
+        "diagnostic_inside_edit": 1124,
+        "zero_hunk_identical": 9,
+        "line_missing": 741
+      }
+    },
+    "test": {
+      "n": 1835,
+      "replay_exact_rate": 1.0,
+      "single_hunk_rate": 0.8490463215258856,
+      "single_span_coverable_rate": 0.8501362397820164,
+      "enclosing_span_replays_rate": 1.0,
+      "n_hunks_histogram": {
+        "0": 2,
+        "1": 1558,
+        "2": 221,
+        "3": 53,
+        "4": 1
+      },
+      "edit_line_count_histogram": {
+        "0": 2,
+        "1": 1440,
+        "2": 207,
+        "3": 95,
+        "4": 19,
+        "5": 14,
+        "6": 5,
+        "7": 6,
+        ">=8": 47
+      },
+      "replacement_line_count_histogram": {
+        "0": 2,
+        "1": 1477,
+        "2": 190,
+        "3": 89,
+        "4": 26,
+        "5": 16,
+        "6": 13,
+        "7": 9,
+        ">=8": 13
+      },
+      "distance_histogram": {
+        "0": 237,
+        "1": 154,
+        "2": 932,
+        "3": 129,
+        "4": 53,
+        "5": 39,
+        "6": 29,
+        "7": 14,
+        "8": 20,
+        "9": 5,
+        "10": 5,
+        ">=11": 67
+      },
+      "counters": {
+        "total": 1835,
+        "replay_exact": 1835,
+        "single_hunk": 1558,
+        "single_span_coverable": 1560,
+        "enclosing_span_replays": 1835,
+        "diagnostic_outside_edit": 1447,
+        "zero_hunk_identical": 2,
+        "diagnostic_inside_edit": 237,
+        "line_missing": 149
+      }
+    }
+  },
+  "gate_G1": {
+    "definition": "fraction of records whose reference edit is exactly one contiguous changed region AND replays exactly to correct_proof",
+    "threshold": 0.8,
+    "rates": {
+      "val": 0.8435711972363166,
+      "test": 0.8490463215258856
+    },
+    "worst_split_rate": 0.8435711972363166,
+    "pass": true,
+    "note": "The weaker 'enclosing span replays' rate is reported per split as enclosing_span_replays_rate and is ~1.0 by construction; it must not be used to claim single-span coverage."
+  }
+}
